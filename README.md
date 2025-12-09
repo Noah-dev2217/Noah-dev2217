@@ -33,6 +33,11 @@ I am driven by a desire to ensure software quality and security, aspiring to be 
 - 🌱 I’m currently learning **Data Engineering** and advanced **Forensic Analysis**.
 - 🥅 **Goal**: To stand out in the tech industry by combining forensic precision with engineering excellence.
 
+<div align="center">
+  <img src="assets/2.1%20Rinoah%20Venedict%20Dela%20Rama.png" width="30%" style="border-radius: 10px; margin: 10px;" />
+  <img src="assets/2.2%20Rinoah%20Venedict%20Dela%20Rama.png" width="30%" style="border-radius: 10px; margin: 10px;" />
+</div>
+
 ---
 
 <h2 id="tech-stack">🛠️ Technical Arsenal</h2>
@@ -92,12 +97,12 @@ When I'm not inspecting packets or debugging code, you can find me:
     <tr>
       <td align="center" width="300">
         <h3 align="center">🌹 Samira</h3>
-        <img src="https://media.tenor.com/7A2o_xZJ3mEAAAAC/samira-league-of-legends.gif" alt="Samira Gif" width="100%" style="border-radius: 10px;"/>
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZmZtZnFrcHBjeGlscXJiaTNwaDBuMW80Yjd6dGU4Z2NrYzZnYmNrYyZlcD12MV9naWZzX3NlYXJjaCZjdD1n/11e0I7RkHWMRh9mnQn/giphy.gif" alt="Samira Gif" width="100%" height="200px" style="object-fit: cover; border-radius: 10px;"/>
         <br/><em>"Style on 'em!"</em>
       </td>
       <td align="center" width="300">
         <h3 align="center">⚔️ Irelia</h3>
-        <img src="https://media.tenor.com/h_e-t7a9aTUAAAAC/irelia-league-of-legends.gif" alt="Irelia Gif" width="100%" style="border-radius: 10px;"/>
+        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWU5eXlkMXZjaG12ZXBxcWJybjV3d2pocGU2MWNmdW9jcHBrdzRtdSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/AkvX7mwtIqr7l0aoCw/giphy.gif" alt="Irelia Gif" width="100%" height="200px" style="object-fit: cover; border-radius: 10px;"/>
         <br/><em>"Ionians, Rise up!"</em>
       </td>
     </tr>
