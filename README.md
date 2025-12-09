@@ -102,13 +102,13 @@ When I'm not inspecting packets or debugging code, you can find me:
       </td>
       <td align="center" width="300">
         <h3 align="center">⚔️ Irelia</h3>
-        <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExNWU5eXlkMXZjaG12ZXBxcWJybjV3d2pocGU2MWNmdW9jcHBrdzRtdSZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/AkvX7mwtIqr7l0aoCw/giphy.gif" alt="Irelia Gif" width="100%" height="200px" style="object-fit: cover; border-radius: 10px;"/>
+        <img src="https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3aXUwbGw3YmdmN3M3M3d6YnRzeGFpbmVsa2g1eWJycW1waWUycWk1YyZlcD12MV9naWZzX3JlbGF0ZWQmY3Q9Zw/EcHz4euPUu6qxDrwBN/giphy.gif" alt="Irelia Gif" width="100%" height="200px" style="object-fit: cover; border-radius: 10px;"/>
         <br/><em>"Ionians, Rise up!"</em>
       </td>
     </tr>
   </table>
   <br/>
-  <i>(Note: If the GIFs above do not load, please replace the src URL with your preferred champion highlights!)</i>
+  <i>"Favorite picks for the Summoner's Rift."</i>
 </div>
 
 ---
